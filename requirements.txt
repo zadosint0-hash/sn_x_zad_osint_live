@@ -1,0 +1,8 @@
+Flask>=3.0,<4
+Werkzeug>=3.0,<4
+gunicorn>=22
+waitress
+requests>=2.32
+python-dotenv>=1.0.1
+pyotp>=2.9
+huggingface-hub>=0.25
